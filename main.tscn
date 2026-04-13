@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bl7ka2hc36uy2"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Button" type="Button" parent="."]
+offset_left = 207.0
+offset_top = 59.0
+offset_right = 341.0
+offset_bottom = 95.0
+text = "Click Me!
+"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 79.0
+offset_top = 43.0
+offset_right = 175.0
+offset_bottom = 80.0
+text = "Happy: 0"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 80.0
+offset_top = 84.0
+offset_right = 148.0
+offset_bottom = 107.0
+text = "Sad: 0"
